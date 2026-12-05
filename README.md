@@ -1,11 +1,11 @@
 # Tata Data Visualisation Job Simulation (Forage)
 
-Completed the Tata "Data Visualisation: Empowering Business with Effective Insights" virtual job simulation on Forage. The work involved building a Power BI report to show business performance clearly to stakeholders.
+Completed the Tata "Data Visualisation: Empowering Business with Effective Insights" virtual job simulation on Forage. The work involved building a Power BI report that presents business performance clearly to stakeholders.
 
 ## 📌 What I Built
 A four-page Power BI report with:
-- **Line chart:** revenue trend over time
-- **Column and line combo chart:** quantity and revenue together
+- **Line chart:** revenue by month
+- **Column and line combo chart:** quantity and revenue by country
 - **Top 10 customers:** column chart of revenue by customer
 - **Filled map:** quantity by country
 
@@ -26,8 +26,10 @@ A four-page Power BI report with:
 ### Quantity by Country (Map)
 ![Quantity Map](quantity_map.png)
 
+📄 [View full report (PDF)](Tata_PowerBI_Report.pdf)
+
 ## ▶️ How to Open
-1. Download the `.pbix` file from this repo.
+1. Download `Tata_PowerBI_Report.pbix` from this repo.
 2. Open it in **Power BI Desktop** (free from Microsoft).
 
 ## 👤 Author
